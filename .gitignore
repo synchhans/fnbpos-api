@@ -1,0 +1,9 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/.pgdata
+npm-start.log
+npm-start.err
+
+/generated/prisma

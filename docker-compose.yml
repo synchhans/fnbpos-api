@@ -1,0 +1,16 @@
+version: "3.9"
+services:
+  db:
+    image: postgres:16
+    container_name: fnbpos_postgres
+    environment:
+      POSTGRES_USER: fnbpos
+      POSTGRES_PASSWORD: fnbpos
+      POSTGRES_DB: fnbpos
+    ports:
+      - "5433:5432"
+    volumes:
+      - fnbpos_pg:/var/lib/postgresql/data
+
+volumes:
+  fnbpos_pg:
